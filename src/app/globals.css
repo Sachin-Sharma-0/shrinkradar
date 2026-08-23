@@ -1,26 +1,39 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Design Tokens - Inspector's Ledger Theme */
+  --bg-base: #221E19;
+  --bg-surface: #2E2820;
+  --paper: #F3EDDD;
+  --ink: #EFE6D2;
+  --ink-muted: #A79C87;
+  --ink-on-paper: #2B2620;
+  --stamp-red: #B23A2E;
+  --stamp-green: #4C7A52;
+  --brass: #C9A227;
+  --font-fraunces: Georgia, "Times New Roman", serif;
+  --font-ibm-plex-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-ibm-plex-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-image: radial-gradient(circle at top right, rgba(201, 162, 39, 0.1), transparent 28rem);
+}
+
+@theme inline {
+  --color-bg-base: var(--bg-base);
+  --color-bg-surface: var(--bg-surface);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-on-paper: var(--ink-on-paper);
+  --color-stamp-red: var(--stamp-red);
+  --color-stamp-green: var(--stamp-green);
+  --color-brass: var(--brass);
+
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-ibm-plex-sans);
+  --font-data: var(--font-ibm-plex-mono);
 }

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "d2c-001",
+    "name": "Example Cereal 500g",
+    "brand": "Acme Foods",
+    "category": "Breakfast Cereals",
+    "platform": "d2c",
+    "url": "https://example.com/products/cereal-500g"
+  },
+  {
+    "id": "d2c-002",
+    "name": "Example Shampoo 400ml",
+    "brand": "FreshLabs",
+    "category": "Hair Care",
+    "platform": "d2c",
+    "url": "https://example.com/products/shampoo-400ml"
+  },
+  {
+    "id": "b2b-001",
+    "name": "Wholesale Widget (Case of 100)",
+    "brand": "Acme Foods",
+    "category": "Industrial Components",
+    "platform": "b2b",
+    "url": "https://example-b2b.com/products/widgets-case-100"
+  }
+]
