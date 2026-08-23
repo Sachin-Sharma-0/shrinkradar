@@ -52,7 +52,7 @@ from our own database — never directly from Bright Data at request time.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/shrinkradar.git
+   git clone https://github.com/Sachin-Sharma-0/shrinkradar.git
    cd shrinkradar
    ```
 
